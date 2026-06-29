@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>간단한 알람 앱</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>알람 설정</h1>
+    <form id="alarmForm">
+      <label>시간
+        <input type="datetime-local" id="datetime" required />
+      </label>
+      <label>제목
+        <input type="text" id="title" placeholder="알람 제목" required />
+      </label>
+      <label>상세설명
+        <textarea id="description" placeholder="상세 내용을 입력하세요" maxlength="200"></textarea>
+      </label>
+      <div class="actions">
+        <button type="submit">알람 추가</button>
+        <button type="button" id="clearAll">전체 삭제</button>
+      </div>
+      <p class="note">가드레일: 최대 10개 알람, 제목 50자 이내, 상세설명 200자 이내, 미래 시간만 등록.</p>
+    </form>
+    <section>
+      <h2>예정된 알람</h2>
+      <ul id="alarmsList"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
+

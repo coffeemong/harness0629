@@ -1,0 +1,23 @@
+﻿:root{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --accent:#2563eb;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);margin:0;padding:20px;color:#111}
+.container{max-width:720px;margin:0 auto;background:var(--card);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.08)}
+h1{margin-top:0}
+form label{display:block;margin-bottom:10px}
+input[type="datetime-local"],input[type="text"],textarea{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:6px}
+.actions{display:flex;gap:10px;margin-top:10px}
+button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+button#clearAll{background:#ef4444}
+.note{margin-top:10px;color:#4b5563;font-size:0.95rem}
+section h2{margin-bottom:8px}
+#alarmsList{list-style:none;padding-left:0}
+.alarm{display:flex;justify-content:space-between;align-items:center;padding:10px;border:1px solid #eef2ff;border-radius:8px;margin-bottom:8px}
+.meta{display:flex;flex-direction:column}
+.meta small{color:var(--muted)}
+.controls button{background:#fff;color:var(--accent);border:1px solid #dbeafe;padding:6px 10px;border-radius:6px;margin-left:6px}
+.fired{opacity:0.6;text-decoration:line-through}
